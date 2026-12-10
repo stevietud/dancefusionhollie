@@ -65,6 +65,13 @@ a{color:var(--pink-d)}
 .countdown .cd-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .hero-badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
 .hbadge{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:8px 12px;font-size:.88rem;font-weight:600}
+a.hbadge{color:#fff;text-decoration:none}
+a.hbadge:hover{background:rgba(255,255,255,.22);text-decoration:underline;text-underline-offset:3px}
+.app-links{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:20px}
+.app-links .app-lbl{font-weight:700}
+.app-btn{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 18px;font-weight:700;text-decoration:none}
+.app-btn:hover{border-color:var(--pink)}
+footer a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
 /* sections */
 section{padding:52px 0}
@@ -172,7 +179,6 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
   <nav class="topnav" aria-label="Sections">
     <a href="#classes">Classes</a><a href="#formats">Formats</a><a href="#first">First class</a><a href="#book">Private sessions</a><a href="#faq">FAQs</a><a href="#contact">Contact</a>
   </nav>
-  <button class="btn small dark" id="dlBtn" type="button">⬇ Download this page</button>
 </div></div>
 
 <header class="hero"><div class="wrap hero-in">
@@ -190,7 +196,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
       </div>
     </div>
     <div class="hero-badges">
-      <span class="hbadge">🏆 Community Champion 2026</span>
+      <a class="hbadge" href="https://www.grimsbytelegraph.co.uk/news/business/chippies-coffee-shops-seafood-sellers-11267980" target="_blank" rel="noopener" title="Read the Grimsby Live article about the 2026 Small Business Saturday Awards">🏆 Community Champion 2026 ↗</a>
       <span class="hbadge">🤝 Foster Friendly recognised</span>
       <span class="hbadge">£5 members · £6 non-members</span>
     </div>
@@ -216,6 +222,11 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
       <button class="btn" type="button" data-ics="wed">Add Wednesday class to calendar</button>
     </article>
   </div>
+  <div class="app-links">
+    <span class="app-lbl">Get the GymCatch app to book:</span>
+    <a class="app-btn" href="https://apps.apple.com/gb/app/id919203926" target="_blank" rel="noopener">GymCatch for iPhone (iOS)</a>
+    <a class="app-btn" href="https://play.google.com/store/apps/details?id=com.gymcatch.android.prod" target="_blank" rel="noopener">GymCatch for Android</a>
+  </div>
 </div></section>
 
 <section class="alt" id="formats"><div class="wrap">
@@ -234,7 +245,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 <section id="first"><div class="wrap">
   <div class="sec-head"><h2>Your first class, sorted</h2><p>Everything a newcomer usually asks, in one place. Turn up as you are — the hardest step is the first one through the door.</p></div>
   <div class="guide-grid">
-    <div class="guide-item"><div class="guide-num">1</div><div><h3>Book on GymCatch</h3><p>Find Dance Fusion on the GymCatch app and book your place — £5 if you're an Oasis member, £6 if not.</p></div></div>
+    <div class="guide-item"><div class="guide-num">1</div><div><h3>Book on GymCatch</h3><p>Find Dance Fusion on the GymCatch app and book your place — £5 if you're an Oasis member, £6 if not. Get the app for <a href="https://apps.apple.com/gb/app/id919203926" target="_blank" rel="noopener">iPhone (iOS)</a> or <a href="https://play.google.com/store/apps/details?id=com.gymcatch.android.prod" target="_blank" rel="noopener">Android</a>.</p></div></div>
     <div class="guide-item"><div class="guide-num">2</div><div><h3>Wear anything comfy</h3><p>Leggings, shorts, trainers — whatever you can move in. No special kit, no matching outfits required.</p></div></div>
     <div class="guide-item"><div class="guide-num">3</div><div><h3>Bring water &amp; a towel</h3><p>You will get warm. A bottle of water and a small towel are all you need besides yourself.</p></div></div>
     <div class="guide-item"><div class="guide-num">4</div><div><h3>Arrive 10 minutes early</h3><p>Say hello to Hollie, find your spot, and let her know it's your first time — she'll look out for you.</p></div></div>
@@ -299,7 +310,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 <section id="faq"><div class="wrap">
   <div class="sec-head"><h2>FAQs</h2></div>
   <details><summary>Do I need dance experience?</summary><p>None at all. Routines are broken down as you go and built to be followed in the moment. Plenty of regulars started with two left feet.</p></details>
-  <details><summary>How do I book a regular class?</summary><p>Through the GymCatch app — search for Dance Fusion at Oasis Health Club. Classes are £5 for Oasis members and £6 for non-members, pay-as-you-go.</p></details>
+  <details><summary>How do I book a regular class?</summary><p>Through the GymCatch app — search for Dance Fusion at Oasis Health Club. Classes are £5 for Oasis members and £6 for non-members, pay-as-you-go. Download GymCatch for <a href="https://apps.apple.com/gb/app/id919203926" target="_blank" rel="noopener">iPhone (iOS)</a> or <a href="https://play.google.com/store/apps/details?id=com.gymcatch.android.prod" target="_blank" rel="noopener">Android</a>.</p></details>
   <details><summary>What should I bring?</summary><p>Trainers, comfortable clothes you can move in, a water bottle and a small towel. That's it.</p></details>
   <details><summary>I'm not fit yet — is it for me?</summary><p>Yes. Every move has a lower-impact option and you can rest whenever you like. Fitness is what the class builds, not what it requires.</p></details>
   <details><summary>How much is a private session?</summary><p>It depends on the session type, length, group size and venue, so prices aren't published. Send a request above and Hollie will confirm the price and availability personally — no payment is taken on this page.</p></details>
@@ -316,7 +327,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 </div></section>
 
 <footer><div class="wrap">
-  Dance Fusion Fitness · Grimsby · Run by Hollie McGrath · Community Champion 2026 · Foster Friendly recognised.<br>
+  Dance Fusion Fitness · Grimsby · Run by Hollie McGrath · <a href="https://www.grimsbytelegraph.co.uk/news/business/chippies-coffee-shops-seafood-sellers-11267980" target="_blank" rel="noopener">Community Champion 2026</a> · Foster Friendly recognised.<br>
   Class details as published by Dance Fusion: Mondays 7:00–8:00pm and Wednesdays 6:50–7:50pm at Oasis Health Club, £5 members / £6 non-members, bookable via GymCatch.<br>
   Photos: Dance Fusion Fitness on Facebook and Docks Academy.
 </div></footer>
@@ -329,15 +340,6 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 var $=function(s,r){return (r||document).querySelector(s)};
 var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 function toast(msg){var t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(function(){t.classList.remove("show")},2600)}
-
-/* ---------- Download this page as index.html ---------- */
-$("#dlBtn").addEventListener("click",function(){
-  var html="<!doctype html>\n"+document.documentElement.outerHTML;
-  var b=new Blob([html],{type:"text/html"});var u=URL.createObjectURL(b);
-  var a=document.createElement("a");a.href=u;a.download="index.html";document.body.appendChild(a);a.click();a.remove();
-  setTimeout(function(){URL.revokeObjectURL(u)},2000);
-  toast("Saved as index.html — images live in the assets folder alongside it");
-});
 
 /* ---------- Next class countdown ---------- */
 var CLASSES=[{day:1,label:"Monday",time:"7:00pm",h:19,m:0,card:"ttMon"},{day:3,label:"Wednesday",time:"6:50pm",h:18,m:50,card:"ttWed"}];
